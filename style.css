@@ -1684,3 +1684,23 @@ a.tag:hover{ background:var(--primary); color:var(--on-primary); border-color:va
   .channel-caption{ margin-left:1.1rem; }
 }
   }
+/* ---------- Hero con Textura 1 (Principios y Protocolos) ----------
+   Capa oscura translúcida sobre la textura para que el texto claro
+   se lea también sobre las esquinas amarillas. Colores fijos: la
+   textura es igual en modo claro y oscuro. */
+.page-hero--textura{
+  background:
+    linear-gradient(rgba(30,14,48,0.28), rgba(30,14,48,0.28)),
+    #3d1c60 url("img/Textura_1.svg") center / cover no-repeat;
+}
+.page-hero--textura h1{ color:#FFF9F3; }
+.page-hero--textura p{ color:#F3EDF9; }
+.page-hero--textura h1,
+.page-hero--textura p{ text-shadow:0 1px 3px rgba(20,8,32,0.45); }
+.page-hero--textura .breadcrumb a,
+.page-hero--textura .breadcrumb .current,
+.page-hero--textura .breadcrumb{ color:rgba(255,249,243,0.85); }
+.page-hero--textura .breadcrumb a:hover{ color:#FFFFFF; }
+/* Botón ahuesado, igual que en el banner final */
+.page-hero--textura .btn-primary{ background:#FFF9F3; color:#3d1c60; }
+.page-hero--textura .btn-primary:hover{ background:#FFFFFF; }
