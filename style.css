@@ -1730,8 +1730,10 @@ a.tag:hover{ background:var(--primary); color:var(--on-primary); border-color:va
 @media (max-width:560px){
   .about-icon-mobile{
     display:block;
-    width:56px;
-    margin:0 auto 2rem;
+    width:72px;
+    /* Mismo espacio arriba y abajo (52px): el margen negativo descuenta
+       el relleno superior de la sección */
+    margin:-28px auto 52px;
   }
   .about-icon-mobile img{ display:block; width:100%; height:auto; }
   .about-block .about-media{ display:none; }
