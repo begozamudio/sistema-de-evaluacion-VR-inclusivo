@@ -1705,3 +1705,15 @@ a.tag:hover{ background:var(--primary); color:var(--on-primary); border-color:va
 /* Botón ahuesado, igual que en el banner final */
 .page-hero--textura .btn-primary{ background:#FFF9F3; color:#3d1c60; }
 .page-hero--textura .btn-primary:hover{ background:#FFFFFF; }
+
+/* ---------- Logo PUCV en el footer ----------
+   El archivo es negro sobre transparente; en modo oscuro se invierte a blanco. */
+.footer-logo-img{
+  display:block;
+  width:auto;
+  height:130px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]) .footer-logo-img{ filter:invert(1); }
+}
+:root[data-theme="dark"] .footer-logo-img{ filter:invert(1); }
