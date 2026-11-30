@@ -1712,7 +1712,7 @@ a.tag:hover{ background:var(--primary); color:var(--on-primary); border-color:va
 .footer-logo-img{
   display:block;
   width:auto;
-  height:80px;
+  height:104px;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]) .footer-logo-img{
