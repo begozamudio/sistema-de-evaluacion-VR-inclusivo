@@ -482,9 +482,9 @@
   margin-bottom:0.6rem;
 }
 /* Miniaturas de las tarjetas: la ilustración del hero de cada página, sin
-   deformar (alto automático) y anclada abajo para que los personajes toquen el
-   borde. El tamaño y la posición de cada una están ajustados para que los
-   personajes no se recorten en el recuadro cuadrado.
+   deformar y a todo el alto del recuadro cuadrado (sin franja vacía arriba).
+   Como la ilustración es más ancha que el recuadro, se recortan los lados:
+   la posición horizontal de cada una encuadra a sus personajes principales.
    Principios: fondo amarillo. Protocolos: fondo lila. */
 .principles-media--comunicacion,
 .principles-media--cognitivo,
@@ -495,39 +495,30 @@
 .principles-media--instrumentos{ background-color:#a080b9; }
 [class*="principles-media--"]{
   background-repeat:no-repeat;
+  background-size:auto 100%;
   background-position:center bottom;
 }
+/* Persona de la izquierda y el diálogo */
 .principles-media--comunicacion{
   background-image:url("img/Comunicacion_ilustración.svg");
-  background-size:122% auto;
+  background-position:29% bottom;
 }
-/* Un solo personaje al centro: basta con el alto completo */
-.principles-media--cognitivo{
-  background-image:url("img/diseno-cognitivo-ilustracion.svg");
-  background-size:auto 100%;
-}
-.principles-media--bienestar{
-  background-image:url("img/Bienestar-ilustracion.svg");
-  background-size:auto 100%;
-}
-.principles-media--roles{
-  background-image:url("img/roles-de-equipo-ilustracion.svg");
-  background-size:156% auto;
-  background-position:47% bottom;
-}
+.principles-media--cognitivo{ background-image:url("img/diseno-cognitivo-ilustracion.svg"); }
+.principles-media--bienestar{ background-image:url("img/Bienestar-ilustracion.svg"); }
+/* Al centro caben las cuatro caras */
+.principles-media--roles{ background-image:url("img/roles-de-equipo-ilustracion.svg"); }
+/* Las dos caras de la izquierda */
 .principles-media--estructura{
   background-image:url("img/Estructura-ilustracion.svg");
-  background-size:118% auto;
+  background-position:20% bottom;
 }
+/* La persona con el visor de RV */
 .principles-media--metricas{
   background-image:url("img/Metricas-ilustracion.svg");
-  background-size:150% auto;
-  background-position:57% bottom;
+  background-position:85% bottom;
 }
-.principles-media--instrumentos{
-  background-image:url("img/Instrumentos-ilustracion.svg");
-  background-size:160% auto;
-}
+/* Persona y documento */
+.principles-media--instrumentos{ background-image:url("img/Instrumentos-ilustracion.svg"); }
 @media (max-width:760px){
   .principles-list{ gap:1.5rem; }
   .principles-card{ padding:1.5rem; }
