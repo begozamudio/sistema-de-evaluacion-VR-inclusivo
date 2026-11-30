@@ -1707,13 +1707,18 @@ a.tag:hover{ background:var(--primary); color:var(--on-primary); border-color:va
 .page-hero--textura .btn-primary:hover{ background:#FFFFFF; }
 
 /* ---------- Logo PUCV en el footer ----------
-   El archivo es negro sobre transparente; en modo oscuro se invierte a blanco. */
+   Logo horizontal a color. En modo oscuro el azul no se lee sobre el fondo
+   morado oscuro, así que va sobre un recuadro claro. */
 .footer-logo-img{
   display:block;
   width:auto;
-  height:130px;
+  height:80px;
 }
 @media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]) .footer-logo-img{ filter:invert(1); }
+  :root:not([data-theme="light"]) .footer-logo-img{
+    background:#FFF9F3; padding:10px 14px; border-radius:10px; box-sizing:content-box;
+  }
 }
-:root[data-theme="dark"] .footer-logo-img{ filter:invert(1); }
+:root[data-theme="dark"] .footer-logo-img{
+  background:#FFF9F3; padding:10px 14px; border-radius:10px; box-sizing:content-box;
+}
