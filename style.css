@@ -1722,3 +1722,17 @@ a.tag:hover{ background:var(--primary); color:var(--on-primary); border-color:va
 :root[data-theme="dark"] .footer-logo-img{
   background:#FFF9F3; padding:10px 14px; border-radius:10px; box-sizing:content-box;
 }
+
+/* ---------- ¿Quiénes somos? en móvil ----------
+   El ícono sale del costado del párrafo y pasa a ir centrado entre el título
+   de la página y "¿Quiénes somos?", así el texto usa todo el ancho. */
+.about-icon-mobile{ display:none; }
+@media (max-width:560px){
+  .about-icon-mobile{
+    display:block;
+    width:56px;
+    margin:0 auto 2rem;
+  }
+  .about-icon-mobile img{ display:block; width:100%; height:auto; }
+  .about-block .about-media{ display:none; }
+}
