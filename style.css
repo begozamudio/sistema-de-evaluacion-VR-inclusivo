@@ -1694,6 +1694,17 @@ a.tag:hover{ background:var(--primary); color:var(--on-primary); border-color:va
     linear-gradient(rgba(30,14,48,0.28), rgba(30,14,48,0.28)),
     #3d1c60 url("img/Textura_1.svg") center / cover no-repeat;
 }
+/* Textura propia de cada página */
+.page-hero--principios{
+  background:
+    linear-gradient(rgba(30,14,48,0.28), rgba(30,14,48,0.28)),
+    #3d1c60 url("img/textura-principios.svg") center / cover no-repeat;
+}
+.page-hero--protocolos{
+  background:
+    linear-gradient(rgba(30,14,48,0.28), rgba(30,14,48,0.28)),
+    #3d1c60 url("img/textura-protocolos.svg") center / cover no-repeat;
+}
 .page-hero--textura h1{ color:#FFF9F3; }
 .page-hero--textura p{ color:#F3EDF9; }
 .page-hero--textura h1,
