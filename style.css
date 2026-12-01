@@ -330,7 +330,7 @@
   .cta-banner{
     max-width:1120px;
     margin:0 auto;
-    background:var(--primary-strong) url("img/textura-1.svg") center / cover no-repeat;
+    background:var(--primary-strong) url("img/textura-1.webp") center / cover no-repeat;
     border-radius:20px;
     text-align:center;
     padding:3.25rem 2rem;
@@ -500,25 +500,25 @@
 }
 /* Persona de la izquierda y el diálogo */
 .principles-media--comunicacion{
-  background-image:url("img/comunicacion-ilustracion.svg");
+  background-image:url("img/comunicacion-ilustracion.webp");
   background-position:29% bottom;
 }
-.principles-media--cognitivo{ background-image:url("img/diseno-cognitivo-ilustracion.svg"); }
-.principles-media--bienestar{ background-image:url("img/bienestar-ilustracion.svg"); }
+.principles-media--cognitivo{ background-image:url("img/diseno-cognitivo-ilustracion.webp"); }
+.principles-media--bienestar{ background-image:url("img/bienestar-ilustracion.webp"); }
 /* Al centro caben las cuatro caras */
-.principles-media--roles{ background-image:url("img/roles-de-equipo-ilustracion.svg"); }
+.principles-media--roles{ background-image:url("img/roles-de-equipo-ilustracion.webp"); }
 /* Las dos caras de la izquierda */
 .principles-media--estructura{
-  background-image:url("img/estructura-ilustracion.svg");
+  background-image:url("img/estructura-ilustracion.webp");
   background-position:20% bottom;
 }
 /* La persona con el visor de RV */
 .principles-media--metricas{
-  background-image:url("img/metricas-ilustracion.svg");
+  background-image:url("img/metricas-ilustracion.webp");
   background-position:85% bottom;
 }
 /* Persona y documento */
-.principles-media--instrumentos{ background-image:url("img/instrumentos-ilustracion.svg"); }
+.principles-media--instrumentos{ background-image:url("img/instrumentos-ilustracion.webp"); }
 @media (max-width:760px){
   .principles-list{ gap:1.5rem; }
   .principles-card{ padding:1.5rem; }
@@ -1131,13 +1131,13 @@ a.tag:hover{ background:var(--primary); color:var(--on-primary); border-color:va
   background-size:min(760px, 58%) auto, 100% 100%;
 }
 .page-hero--comunicacion{
-  background-image:url("img/comunicacion-ilustracion.svg"), var(--hero-degradado);
+  background-image:url("img/comunicacion-ilustracion.webp"), var(--hero-degradado);
 }
 .page-hero--cognitivo{
-  background-image:url("img/diseno-cognitivo-ilustracion.svg"), var(--hero-degradado);
+  background-image:url("img/diseno-cognitivo-ilustracion.webp"), var(--hero-degradado);
 }
 .page-hero--bienestar{
-  background-image:url("img/bienestar-ilustracion.svg"), var(--hero-degradado);
+  background-image:url("img/bienestar-ilustracion.webp"), var(--hero-degradado);
 }
 /* Bienestar: el cuerpo está cortado arriba, así que la ilustración debe tocar el borde
    superior e inferior del hero (alto 100%) y llegar hasta el borde derecho de la pantalla.
@@ -1200,16 +1200,16 @@ a.tag:hover{ background:var(--primary); color:var(--on-primary); border-color:va
   background-color:#a080b9;
 }
 .page-hero--roles{
-  background-image:url("img/roles-de-equipo-ilustracion.svg"), var(--hero-degradado);
+  background-image:url("img/roles-de-equipo-ilustracion.webp"), var(--hero-degradado);
 }
 .page-hero--metricas{
-  background-image:url("img/metricas-ilustracion.svg"), var(--hero-degradado);
+  background-image:url("img/metricas-ilustracion.webp"), var(--hero-degradado);
 }
 .page-hero--estructura{
-  background-image:url("img/estructura-ilustracion.svg"), var(--hero-degradado);
+  background-image:url("img/estructura-ilustracion.webp"), var(--hero-degradado);
 }
 .page-hero--instrumentos{
-  background-image:url("img/instrumentos-ilustracion.svg"), var(--hero-degradado);
+  background-image:url("img/instrumentos-ilustracion.webp"), var(--hero-degradado);
 }
 /* Sobre el lila, la dispersión de cuadrados va en amarillo */
 .page-hero--roles.page-hero--cuadrados::before,
@@ -1763,17 +1763,17 @@ a.tag:hover{ background:var(--primary); color:var(--on-primary); border-color:va
 .page-hero--textura{
   background:
     linear-gradient(rgba(30,14,48,0.28), rgba(30,14,48,0.28)),
-    #3d1c60 url("img/textura-1.svg") center / cover no-repeat;
+    #3d1c60 url("img/textura-1.webp") center / cover no-repeat;
 }
 /* Textura propia de cada página, con sus colores reales (sin capa oscura).
    Principios: franja inferior de la textura, morado oscuro → amarillo.
    Protocolos: de amarillo (abajo a la izquierda) a rosado y lila, mayormente lila.
    Principios usa texto claro; Protocolos, por ser más claro, texto morado oscuro. */
 .page-hero--principios{
-  background:#F7B733 url("img/textura-principios.svg") 0% 82% / 100% auto no-repeat;
+  background:#F7B733 url("img/textura-principios.webp") 0% 82% / 100% auto no-repeat;
 }
 .page-hero--protocolos{
-  background:#9C84C0 url("img/textura-protocolos.svg") 0% 62% / 100% auto no-repeat;
+  background:#9C84C0 url("img/textura-protocolos.webp") 0% 62% / 100% auto no-repeat;
 }
 .page-hero--textura.page-hero--principios h1,
 .page-hero--textura.page-hero--principios p{ text-shadow:0 1px 6px rgba(20,8,32,0.55), 0 0 2px rgba(20,8,32,0.35); }
