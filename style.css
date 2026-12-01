@@ -1695,16 +1695,32 @@ a.tag:hover{ background:var(--primary); color:var(--on-primary); border-color:va
     #3d1c60 url("img/Textura_1.svg") center / cover no-repeat;
 }
 /* Textura propia de cada página */
+/* Sin capa oscura: se ven los colores reales de la textura.
+   Se encuadra la zona más amarilla (Principios) y más lila (Protocolos),
+   y el texto pasa a morado oscuro para leerse sobre los tonos claros. */
 .page-hero--principios{
-  background:
-    linear-gradient(rgba(30,14,48,0.28), rgba(30,14,48,0.28)),
-    #3d1c60 url("img/textura-principios.svg") center / cover no-repeat;
+  background:#F7B733 url("img/textura-principios.svg") 0% 0% / 200% auto no-repeat;
 }
 .page-hero--protocolos{
-  background:
-    linear-gradient(rgba(30,14,48,0.28), rgba(30,14,48,0.28)),
-    #3d1c60 url("img/textura-protocolos.svg") center / cover no-repeat;
+  background:#9C84C0 url("img/textura-protocolos.svg") 100% 78% / 200% auto no-repeat;
 }
+.page-hero--textura.page-hero--principios h1,
+.page-hero--textura.page-hero--protocolos h1{ color:#24103a; text-shadow:none; }
+.page-hero--textura.page-hero--principios p,
+.page-hero--textura.page-hero--protocolos p{ color:#24103a; text-shadow:none; }
+.page-hero--textura.page-hero--principios .breadcrumb,
+.page-hero--textura.page-hero--principios .breadcrumb a,
+.page-hero--textura.page-hero--principios .breadcrumb .current,
+.page-hero--textura.page-hero--protocolos .breadcrumb,
+.page-hero--textura.page-hero--protocolos .breadcrumb a,
+.page-hero--textura.page-hero--protocolos .breadcrumb .current{ color:#24103a; }
+.page-hero--textura.page-hero--principios .breadcrumb a:hover,
+.page-hero--textura.page-hero--protocolos .breadcrumb a:hover{ color:#000; }
+/* Botón morado oscuro con texto claro, para destacar sobre fondo claro */
+.page-hero--textura.page-hero--principios .btn-primary,
+.page-hero--textura.page-hero--protocolos .btn-primary{ background:#3d1c60; color:#FFF9F3; }
+.page-hero--textura.page-hero--principios .btn-primary:hover,
+.page-hero--textura.page-hero--protocolos .btn-primary:hover{ background:#24103a; color:#FFFFFF; }
 .page-hero--textura h1{ color:#FFF9F3; }
 .page-hero--textura p{ color:#F3EDF9; }
 .page-hero--textura h1,
