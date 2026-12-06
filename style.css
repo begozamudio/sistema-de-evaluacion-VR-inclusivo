@@ -1850,3 +1850,26 @@ a.tag:hover{ background:var(--primary); color:var(--on-primary); border-color:va
 main:focus{ outline:none; }
 /* Que el menú fijo no tape el inicio del contenido al saltar */
 #contenido{ scroll-margin-top:70px; }
+
+/* Glosario de Comunicación: en móvil cada fila se muestra como tarjeta apilada */
+@media (max-width:560px){
+  .glossary-table--stack thead{
+    position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap;
+  }
+  .glossary-table--stack,
+  .glossary-table--stack tbody,
+  .glossary-table--stack tr,
+  .glossary-table--stack td{ display:block; width:100%; }
+  .glossary-table--stack tr{ border-bottom:1px solid var(--border); padding:0.9rem 1.1rem; }
+  .glossary-table--stack tr:last-child{ border-bottom:none; }
+  .glossary-table--stack td,
+  .glossary-table--stack tr:last-child td{ border-bottom:none; padding:0.2rem 0; }
+  .glossary-table--stack td:first-child{ white-space:normal; font-size:1rem; padding-bottom:0.4rem; }
+  .glossary-table--stack td:not(:first-child)::before{
+    content:attr(data-label);
+    display:block;
+    font-family:'Inter', sans-serif; font-size:0.72rem; font-weight:700;
+    text-transform:uppercase; letter-spacing:0.05em; color:var(--text);
+    margin-top:0.35rem;
+  }
+}
