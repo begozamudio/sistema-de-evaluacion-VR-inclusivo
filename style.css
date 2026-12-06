@@ -1860,11 +1860,15 @@ main:focus{ outline:none; }
   .glossary-table--stack tbody,
   .glossary-table--stack tr,
   .glossary-table--stack td{ display:block; width:100%; }
-  .glossary-table--stack tr{ border-bottom:1px solid var(--border); padding:0.9rem 1.1rem; }
+  .glossary-table--stack tr{ border-bottom:1px solid var(--border); padding-bottom:0.9rem; }
   .glossary-table--stack tr:last-child{ border-bottom:none; }
   .glossary-table--stack td,
-  .glossary-table--stack tr:last-child td{ border-bottom:none; padding:0.2rem 0; }
-  .glossary-table--stack td:first-child{ white-space:normal; font-size:1rem; padding-bottom:0.4rem; }
+  .glossary-table--stack tr:last-child td{ border-bottom:none; padding:0.2rem 1.1rem; }
+  .glossary-table--stack td:first-child,
+  .glossary-table--stack tr:last-child td:first-child{
+    white-space:normal; font-family:'Inter', sans-serif; font-weight:700; font-size:1rem;
+    background:var(--secondary); padding:0.75rem 1.1rem; margin-bottom:0.35rem;
+  }
   .glossary-table--stack td:not(:first-child)::before{
     content:attr(data-label);
     display:block;
