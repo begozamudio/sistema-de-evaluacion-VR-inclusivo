@@ -15,7 +15,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=TASA+Orbiter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <link rel="icon" type="image/svg+xml" href="img/favicon-pestana.svg">
-<link rel="stylesheet" href="style.css?v=2026-12-06">
+<link rel="stylesheet" href="style.css?v=2026-12-08">
 </head>
 
 <body>
@@ -86,7 +86,7 @@
         </p>
 
         <div class="glossary-table-wrap">
-          <table class="glossary-table metrics-table">
+          <table class="glossary-table metrics-table metrics-table--stack">
             <thead>
               <tr>
                 <th scope="col">Métrica</th>
@@ -99,46 +99,46 @@
             <tbody>
               <tr>
                 <th scope="rowgroup" rowspan="2">Eficacia</th>
-                <td>Éxito de tarea</td>
-                <td>Cuantitativo</td>
-                <td>Matriz de observación</td>
-                <td>Observador</td>
+                <td class="metric-indicator">Éxito de tarea</td>
+                <td data-label="Tipo">Cuantitativo</td>
+                <td data-label="Instrumento">Matriz de observación</td>
+                <td data-label="Quién registra">Observador</td>
               </tr>
               <tr>
-                <td>Registro de errores</td>
-                <td>Cualitativo y cuantitativo</td>
-                <td>Matriz de observación</td>
-                <td>Observador</td>
+                <td class="metric-indicator">Registro de errores</td>
+                <td data-label="Tipo">Cualitativo y cuantitativo</td>
+                <td data-label="Instrumento">Matriz de observación</td>
+                <td data-label="Quién registra">Observador</td>
               </tr>
             </tbody>
             <tbody>
               <tr>
                 <th scope="rowgroup">Eficiencia</th>
-                <td>Tiempo en tarea</td>
-                <td>Cuantitativo</td>
-                <td>Matriz de observación</td>
-                <td>Observador</td>
+                <td class="metric-indicator">Tiempo en tarea</td>
+                <td data-label="Tipo">Cuantitativo</td>
+                <td data-label="Instrumento">Matriz de observación</td>
+                <td data-label="Quién registra">Observador</td>
               </tr>
             </tbody>
             <tbody>
               <tr>
                 <th scope="rowgroup" rowspan="3">Satisfacción</th>
-                <td>Percepción del usuario</td>
-                <td>Cualitativo y cuantitativo</td>
-                <td>Cuestionario de satisfacción</td>
-                <td>Moderador</td>
+                <td class="metric-indicator">Percepción del usuario</td>
+                <td data-label="Tipo">Cualitativo y cuantitativo</td>
+                <td data-label="Instrumento">Cuestionario de satisfacción</td>
+                <td data-label="Quién registra">Moderador</td>
               </tr>
               <tr>
-                <td>Conductas observadas</td>
-                <td>Cualitativo</td>
-                <td>Matriz de observación</td>
-                <td>Observador</td>
+                <td class="metric-indicator">Conductas observadas</td>
+                <td data-label="Tipo">Cualitativo</td>
+                <td data-label="Instrumento">Matriz de observación</td>
+                <td data-label="Quién registra">Observador</td>
               </tr>
               <tr>
-                <td>Bienestar físico</td>
-                <td>Cuantitativo y cualitativo</td>
-                <td>Cuestionario de sintomatología</td>
-                <td>Moderador</td>
+                <td class="metric-indicator">Bienestar físico</td>
+                <td data-label="Tipo">Cuantitativo y cualitativo</td>
+                <td data-label="Instrumento">Cuestionario de sintomatología</td>
+                <td data-label="Quién registra">Moderador</td>
               </tr>
             </tbody>
           </table>

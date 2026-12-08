@@ -1877,3 +1877,40 @@ main:focus{ outline:none; }
     margin-top:0.35rem;
   }
 }
+
+/* Tabla de métricas: en móvil cada métrica se muestra como tarjeta apilada */
+@media (max-width:560px){
+  .metrics-table--stack thead{
+    position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap;
+  }
+  .metrics-table--stack,
+  .metrics-table--stack tbody,
+  .metrics-table--stack tr,
+  .metrics-table--stack th,
+  .metrics-table--stack td{ display:block; width:100%; }
+  .metrics-table--stack tbody{ border-bottom:1px solid var(--border); }
+  .metrics-table--stack tbody:last-child{ border-bottom:none; }
+  .metrics-table--stack tbody th,
+  .metrics-table--stack tbody:last-child th{
+    white-space:normal; font-family:'Inter', sans-serif; font-weight:700; font-size:1rem;
+    color:var(--text); background:var(--secondary);
+    border:none; padding:0.75rem 1.1rem;
+  }
+  .metrics-table--stack tr{ padding:0 0 0.9rem; }
+  .metrics-table--stack tr + tr{ padding-top:0.6rem; }
+  .metrics-table--stack tr + tr{ border-top:1px dashed var(--border); }
+  .metrics-table--stack th + td{ margin-top:0.6rem; }
+  .metrics-table--stack td,
+  .metrics-table--stack tr:last-child td,
+  .metrics-table--stack tbody:not(:last-child) tr:last-child td{ border-bottom:none; padding:0.2rem 1.1rem; }
+  .metrics-table--stack td.metric-indicator{
+    white-space:normal; color:var(--primary-strong); font-weight:700; font-size:0.95rem;
+  }
+  .metrics-table--stack td[data-label]::before{
+    content:attr(data-label);
+    display:block;
+    font-family:'Inter', sans-serif; font-size:0.72rem; font-weight:700;
+    text-transform:uppercase; letter-spacing:0.05em; color:var(--text);
+    margin-top:0.35rem;
+  }
+}
